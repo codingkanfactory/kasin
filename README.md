@@ -79,3 +79,4 @@ npx vercel dev
 - Data tetap masuk ke spreadsheet lama, tab `RIWAYAT_REKENING`,
   melanjutkan baris terakhir. Rumus NO dan SALDO tidak ditimpa.
 # kasin
+# kasin
